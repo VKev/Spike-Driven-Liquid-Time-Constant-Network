@@ -1,0 +1,58 @@
+class_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
+  args:
+  - !!python/name:numpy.ndarray ''
+  - !!python/tuple
+    - 0
+  - !!binary |
+    Yg==
+  state: !!python/tuple
+  - 1
+  - !!python/tuple
+    - 7
+  - !!python/object/apply:numpy.dtype
+    args:
+    - f4
+    - false
+    - true
+    state: !!python/tuple
+    - 3
+    - <
+    - null
+    - null
+    - null
+    - -1
+    - -1
+    - 0
+  - false
+  - !!binary |
+    5yofPrrwpz4Rk9U+eeyZPjF/S0Dg9+c/qZBOPw==
+cm_init_max: 0.5
+cm_init_min: 0.5
+cm_max_value: 1000
+cm_min_value: 1.0e-06
+fix_cm: null
+fix_gleak: null
+fix_vleak: null
+gleak_init_max: 1.0
+gleak_init_min: 1.0
+gleak_max_value: 1000
+gleak_min_value: 1.0e-05
+hidden_units: 32
+input_dim: 7
+lr: 0.001
+model_type: spike_ltc
+num_classes: 7
+sparsity: 0.0
+spike_cfg:
+  ode_unfolds: 6
+  output_type: filtered
+  surrogate_slope: 5.0
+  tau_adapt: 20.0
+  tau_out: 2.0
+  tau_syn: 2.0
+  use_adaptation: true
+time_major: true
+w_init_max: 1.0
+w_init_min: 0.01
+w_max_value: 1000
+w_min_value: 1.0e-05
