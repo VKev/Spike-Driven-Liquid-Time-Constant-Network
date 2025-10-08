@@ -16,4 +16,3 @@
 from __future__ import absolute_import
 
 from .wirings import Wiring, FullyConnected, NCP, AutoNCP, Random
-from .wirings_spike import WiringSpike, FullyConnectedSpike

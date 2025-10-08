@@ -17,11 +17,11 @@
 
 
 from ncps.torch.ltc_cell import LTCCell
-from ncps.torch.ltc_cell_spike import SpikeLTCCell
+from ncps.torch.ltc_cell_spike import SpikingLTCCell
 from .cfc_cell import CfCCell
 from .wired_cfc_cell import WiredCfCCell
 from .cfc import CfC
 from .ltc import LTC
-from .ltc_spike import SpikeLTC
+from .ltc_spike import SpikingLTC
 
-__all__ = ["CfC", "CfCCell", "LTC", "LTCCell", "WiredCfCCell", "SpikeLTC", "SpikeLTCCell"]
+__all__ = ["CfC", "CfCCell", "LTC", "LTCCell", "WiredCfCCell", "SpikingLTC", "SpikingLTCCell"]
